@@ -1,0 +1,20 @@
+Targets for a run on the authors' data (printed in the paper; not run, the data are private)
+item	paper value	where
+entries to the platform	3,662	2.txt line 2409
+unique IP (after the IP rule, or after the IP and panelist rules: the text does not say)	3,002	Table B.1, 2.txt lines 2383 to 2384 and 2409 to 2410
+entered using a computer	2,445	Table B.1
+consented	1,858	Table B.1
+completed demographic questions	1,802	Table B.1
+finished the experiment	1,188	Table B.1
+after copied responses	1,187	Table B.1
+after the outage	1,184	Table B.1
+after unintelligible responses (final sample)	1,174	Table B.1, 2.txt lines 2391 to 2402
+cells: low control, low treated, high control, high treated	276, 244, 336, 318	Table A.3, 2.txt lines 1685 to 1687 and 1746 to 1748
+Table 1 col 1, Y_CL	0.000 (0.060)	2.txt lines 796 to 967
+Table 1 col 1, Y_TL	1.242 (0.065)	same
+Table 1 col 1, Y_CH	0.548 (0.061)	same
+Table 1 col 1, Y_TH	1.382 (0.059)	same
+Table 1 col 1, gap among controls	0.548 (0.086)	same
+Table 1 col 1, gap among treated	0.139 (0.087)	same
+Table 1 col 1, difference in treatment effects (main output)	-0.408 (0.122)	same
+Match rule for the main output: within 4 percent of -0.408 in level (-0.392 to -0.424), same sign.

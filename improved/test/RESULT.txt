@@ -1,0 +1,55 @@
+Execution test on made-up files (MADE UP, FOR EXECUTION ONLY): results only, no numbers.
+passed	made-up files written
+passed	made-up file participants.csv starts with the marker line
+passed	made-up file gradings_task.jsonl starts with the marker line
+passed	made-up file gradings_followup.jsonl starts with the marker line
+passed	made-up file expected_drop.csv starts with the marker line
+passed	rule (A1): no action gives 0
+passed	rule (A1): B1 = 0 everywhere gives 0 even with top B2 and B3
+passed	rule (A1): one root-cause action with B2 = B3 = 0 gives 1
+passed	rule (A1): the best root-cause action counts
+passed	rule (A1): a non-root-cause action never counts
+passed	root cause: none without actions
+passed	root cause: one action with B1 = 1
+passed	writing rule: content 0 and 199 characters gives 0
+passed	writing rule: content 0 and 200 characters keeps writing
+passed	writing rule: content above 0 and 199 characters keeps writing
+passed	a score above the rubric's top is refused
+passed	01_sample.py runs
+passed	count after each sample rule equals the count fixed by construction
+passed	kept participants are exactly the ones built to be kept
+passed	sample output starts with the marker line
+passed	outage switch 'treated' keeps exactly the one control inside the window
+passed	02_scores.py runs
+passed	scores output starts with the marker line
+passed	one score line per kept participant
+passed	overall score (per-iteration order) equals an independent loop to 1e-9
+passed	root-cause share equals an independent loop to 1e-9
+passed	follow-up score equals an independent loop to 1e-9
+passed	duration is top-coded at 20 minutes
+passed	writing rule applied: 199 characters with content 0 gives writing 0
+passed	writing rule not applied at 200 characters
+passed	writing rule not applied when content is above 0
+passed	overall score (average-first switch) equals an independent loop to 1e-9
+passed	the two orders differ on the participant built for it
+passed	each z-score has mean 0 and SD 1 in the low-education control group
+passed	SD switch 0: the z-score has population SD 1 in the reference group
+passed	a participant with nine gradings stops the run
+passed	a duplicated grading stops the run
+passed	03_table1.py runs
+passed	table output starts with the marker line
+passed	every row of Table 1 equals the cell-mean contrast computed by groupby, to 1e-9
+passed	difference in effects = gap among treated - gap among controls = effect high - effect low
+passed	observations equal the kept sample
+passed	robust standard errors (HC1) equal a hand sandwich to 1e-9
+passed	robust standard errors (HC3) equal a hand sandwich to 1e-9
+passed	planted difference in treatment effects comes back to 1e-9
+passed	planted gap among controls comes back to 1e-9
+passed	00_build_requests.py runs
+passed	requests file starts with the marker line
+passed	ten task requests per kept participant
+passed	every request carries the authors' system prompt unchanged
+passed	every request carries the rubric of the participant's task version
+passed	the request builder imports no network module
+passed	temporary outputs of the made-up run deleted
+OVERALL: passed (53 of 53 checks passed)

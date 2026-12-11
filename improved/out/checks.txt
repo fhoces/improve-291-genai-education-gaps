@@ -1,0 +1,57 @@
+Checks of the code's constants against the authors' published rubrics (github.com/ramirogalvez/ai-skill-gap-experiment-data, commit c144fe6)
+check	value in the rubric	value in the code	verdict
+lunch diagnosis max points	rubric 6	code 6	match
+lunch diagnosis items	rubric ['A1', 'A2', 'A3']	code ['A1', 'A2', 'A3']	match
+lunch A1 top score	rubric 2	code 2	match
+lunch A2 top score	rubric 2	code 2	match
+lunch A3 top score	rubric 2	code 2	match
+lunch solution max points	rubric 4	code 4	match
+lunch B1 top score	rubric 1	code 1	match
+lunch B2 top score	rubric 2	code 2	match
+lunch B3 top score	rubric 1	code 1	match
+lunch rule (A1) top, 1 + top B2 + top B3 of the rubric, against solution max	rubric 4	code 4	match
+lunch content total	rubric 10	code 10	match
+lunch writing total	rubric 10	code 10	match
+lunch writing 1 (Ortografía y gramática) top score	rubric 2	code 2	match
+lunch writing 2 (Claridad y legibilidad) top score	rubric 3	code 3	match
+lunch writing 3 (Organización del texto) top score	rubric 4	code 4	match
+lunch writing 4 (Registro adecuado) top score	rubric 1	code 1	match
+lunch writing items sum	rubric 10	code 10	match
+lunch follow-up open top score	rubric 2	code 2	match
+rest diagnosis max points	rubric 6	code 6	match
+rest diagnosis items	rubric ['A1', 'A2', 'A3']	code ['A1', 'A2', 'A3']	match
+rest A1 top score	rubric 2	code 2	match
+rest A2 top score	rubric 2	code 2	match
+rest A3 top score	rubric 2	code 2	match
+rest solution max points	rubric 4	code 4	match
+rest B1 top score	rubric 1	code 1	match
+rest B2 top score	rubric 2	code 2	match
+rest B3 top score	rubric 1	code 1	match
+rest rule (A1) top, 1 + top B2 + top B3 of the rubric, against solution max	rubric 4	code 4	match
+rest content total	rubric 10	code 10	match
+rest writing total	rubric 10	code 10	match
+rest writing 1 (Ortografía y gramática) top score	rubric 2	code 2	match
+rest writing 2 (Claridad y legibilidad) top score	rubric 3	code 3	match
+rest writing 3 (Organización del texto) top score	rubric 4	code 4	match
+rest writing 4 (Registro adecuado) top score	rubric 1	code 1	match
+rest writing items sum	rubric 10	code 10	match
+rest follow-up open top score	rubric 2	code 2	match
+sales diagnosis max points	rubric 6	code 6	match
+sales diagnosis items	rubric ['A1', 'A2', 'A3']	code ['A1', 'A2', 'A3']	match
+sales A1 top score	rubric 2	code 2	match
+sales A2 top score	rubric 2	code 2	match
+sales A3 top score	rubric 2	code 2	match
+sales solution max points	rubric 4	code 4	match
+sales B1 top score	rubric 1	code 1	match
+sales B2 top score	rubric 2	code 2	match
+sales B3 top score	rubric 1	code 1	match
+sales rule (A1) top, 1 + top B2 + top B3 of the rubric, against solution max	rubric 4	code 4	match
+sales content total	rubric 10	code 10	match
+sales writing total	rubric 10	code 10	match
+sales writing 1 (Ortografía y gramática) top score	rubric 2	code 2	match
+sales writing 2 (Claridad y legibilidad) top score	rubric 3	code 3	match
+sales writing 3 (Organización del texto) top score	rubric 4	code 4	match
+sales writing 4 (Registro adecuado) top score	rubric 1	code 1	match
+sales writing items sum	rubric 10	code 10	match
+sales follow-up open top score	rubric 2	code 2	match
+All match: yes
